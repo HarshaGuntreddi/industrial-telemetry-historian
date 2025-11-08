@@ -1,0 +1,13 @@
+{
+  "title": "Historian Ingest & Health",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "MQTT / OPCUA Samples",
+      "targets": [
+        { "expr": "rate(mqtt_samples_total[1m])", "legendFormat": "mqtt" },
+        { "expr": "rate(opcua_samples_total[1m])", "legendFormat": "opcua" }
+      ]
+    }
+  ]
+}
